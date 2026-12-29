@@ -1,0 +1,151 @@
+{
+  "avertissement": "AVERTISSEMENT : document représentatif créé pour la démonstration (non officiel).",
+  "pole": "Infrastructure Digitale",
+  "presentation": "Le pôle Infrastructure Digitale forme des techniciens spécialisés dans les réseaux, les systèmes, la sécurité et le cloud.",
+  "filieres": [
+    {
+      "nom": "Réseaux et Systèmes",
+      "presentation": "La filière Réseaux et Systèmes forme des techniciens spécialisés capables d'installer, configurer et administrer les réseaux et les serveurs d'une entreprise.",
+      "competences": [
+        "Protocoles TCP/IP",
+        "Configuration de routeurs et commutateurs",
+        "Administration Windows Server",
+        "Administration Linux",
+        "Virtualisation"
+      ],
+      "debouches": [
+        "Technicien réseaux",
+        "Administrateur systèmes",
+        "Technicien support informatique"
+      ],
+      "programme": [
+        {
+          "module": "Réseaux TCP/IP",
+          "objectif": "comprendre l'adressage IP et le fonctionnement des réseaux."
+        },
+        {
+          "module": "Routage et commutation",
+          "objectif": "configurer des routeurs et des switchs."
+        },
+        {
+          "module": "Windows Server",
+          "objectif": "administrer un annuaire Active Directory."
+        },
+        {
+          "module": "Linux",
+          "objectif": "administrer des serveurs Linux en ligne de commande."
+        },
+        {
+          "module": "Virtualisation",
+          "objectif": "créer et gérer des machines virtuelles."
+        }
+      ],
+      "metiers": [
+        {
+          "metier": "Administrateur systèmes",
+          "description": "Installe, configure et maintient les serveurs d'une entreprise."
+        },
+        {
+          "metier": "Technicien réseaux",
+          "description": "Met en place et dépanne les équipements réseau."
+        }
+      ]
+    },
+    {
+      "nom": "Cybersécurité",
+      "presentation": "La filière Cybersécurité forme des techniciens spécialisés capables de protéger les systèmes informatiques contre les attaques.",
+      "competences": [
+        "Sécurité des réseaux",
+        "Analyse de vulnérabilités",
+        "Tests d'intrusion éthiques",
+        "Surveillance des incidents",
+        "Cryptographie"
+      ],
+      "debouches": [
+        "Analyste SOC",
+        "Technicien en cybersécurité",
+        "Pentester junior"
+      ],
+      "programme": [
+        {
+          "module": "Fondamentaux de la sécurité",
+          "objectif": "comprendre les menaces et les principes de protection."
+        },
+        {
+          "module": "Sécurité réseau",
+          "objectif": "configurer des pare-feu et des VPN."
+        },
+        {
+          "module": "Tests d'intrusion",
+          "objectif": "identifier les failles d'un système de façon éthique."
+        },
+        {
+          "module": "SOC et supervision",
+          "objectif": "détecter et analyser les incidents de sécurité."
+        },
+        {
+          "module": "Cryptographie",
+          "objectif": "protéger les données par le chiffrement."
+        }
+      ],
+      "metiers": [
+        {
+          "metier": "Analyste SOC",
+          "description": "Surveille les alertes de sécurité et réagit aux incidents."
+        },
+        {
+          "metier": "Pentester",
+          "description": "Teste la sécurité des systèmes en simulant des attaques autorisées."
+        }
+      ]
+    },
+    {
+      "nom": "Cloud Computing",
+      "presentation": "La filière Cloud Computing forme des techniciens spécialisés capables de déployer et d'exploiter des applications sur des plateformes cloud.",
+      "competences": [
+        "Services cloud AWS et Azure",
+        "Conteneurs Docker",
+        "Orchestration Kubernetes",
+        "Infrastructure as Code",
+        "Supervision des services"
+      ],
+      "debouches": [
+        "Technicien cloud",
+        "Administrateur cloud",
+        "Ingénieur DevOps junior"
+      ],
+      "programme": [
+        {
+          "module": "Fondamentaux du cloud",
+          "objectif": "comprendre les modèles IaaS, PaaS et SaaS."
+        },
+        {
+          "module": "Docker",
+          "objectif": "empaqueter une application dans des conteneurs."
+        },
+        {
+          "module": "Kubernetes",
+          "objectif": "orchestrer des conteneurs à grande échelle."
+        },
+        {
+          "module": "Infrastructure as Code",
+          "objectif": "automatiser la création d'infrastructures avec Terraform."
+        },
+        {
+          "module": "Supervision",
+          "objectif": "surveiller la disponibilité des services cloud."
+        }
+      ],
+      "metiers": [
+        {
+          "metier": "Administrateur cloud",
+          "description": "Déploie et maintient les ressources d'une entreprise dans le cloud."
+        },
+        {
+          "metier": "Ingénieur DevOps",
+          "description": "Automatise le déploiement et l'exploitation des applications."
+        }
+      ]
+    }
+  ]
+}

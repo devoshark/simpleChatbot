@@ -1,0 +1,53 @@
+POLE : INTELLIGENCE ARTIFICIELLE
+
+FILIERE : INTELLIGENCE ARTIFICIELLE
+
+Présentation :
+La filière Intelligence Artificielle forme des
+techniciens spécialisés capables de concevoir
+et de développer des solutions intelligentes.
+
+Compétences développées :
+- Programmation Python
+- Analyse et traitement des données
+- Machine Learning
+- Deep Learning
+- Traitement du langage naturel
+
+Débouchés professionnels :
+- Développeur IA
+- Data Analyst
+- Développeur Machine Learning
+
+PROGRAMME DE FORMATION : INTELLIGENCE ARTIFICIELLE
+
+Module : Python
+Objectif : maîtriser la programmation Python.
+
+Module : Data Analysis
+Objectif : nettoyer, analyser et visualiser les données.
+
+Module : Machine Learning
+Objectif : développer des modèles prédictifs.
+
+Module : Deep Learning
+Objectif : utiliser les réseaux de neurones artificiels.
+
+Module : NLP
+Objectif : développer des applications de traitement
+automatique du langage naturel.
+
+METIERS LIES A L'INTELLIGENCE ARTIFICIELLE
+
+Data Analyst :
+Analyse les données et produit des rapports
+permettant d'aider à la prise de décision.
+
+Développeur IA :
+Développe et intègre des applications utilisant
+des techniques d'intelligence artificielle.
+
+Machine Learning Engineer :
+Conçoit, entraîne et déploie des modèles
+de Machine Learning.
+
